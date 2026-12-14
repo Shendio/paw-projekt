@@ -40,5 +40,5 @@ export class CreateTicketDto {
   @ApiProperty({ example: 1, description: 'ID projektu' })
   @IsInt()
   @Min(1)
-  projectid: number;
+  projectId: number;
 }
